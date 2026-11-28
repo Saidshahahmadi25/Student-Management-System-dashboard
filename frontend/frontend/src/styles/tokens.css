@@ -1,0 +1,106 @@
+/* styles/tokens.css
+   Design tokens: every color, radius and shadow used in the app lives here.
+   Change a value here and the whole dashboard follows. */
+
+:root {
+  --font: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Surfaces & text */
+  --bg: #f2f5f4;
+  --surface: #ffffff;
+  --surface-2: #f6f8f7;
+  --surface-3: #edf1ef;
+  --border: #e4eae7;
+  --text: #0f1f1b;
+  --text-2: #4b5b56;
+  --muted: #84948f;
+
+  /* Brand */
+  --primary: #1b4d43;
+  --primary-hover: #143c34;
+  --on-primary: #ffffff;
+  --accent: #2bc48a;
+  --accent-strong: #1a9e6c;
+  --accent-soft: #e2f6ed;
+  --lime: #b7eb7a;
+  --lime-hover: #a6e163;
+  --on-lime: #1d3a10;
+
+  /* Sidebar */
+  --sidebar-bg: #0e3029;
+  --sidebar-hover: #15403a;
+  --sidebar-active: #1a4b43;
+  --sidebar-text: #d3e6df;
+  --sidebar-muted: #7fa69a;
+  --sidebar-border: rgba(255, 255, 255, 0.08);
+
+  /* Status */
+  --success: #1a9e6c;
+  --success-soft: #e2f6ed;
+  --warning: #b7791f;
+  --warning-soft: #fdf2dc;
+  --danger: #d9214e;
+  --danger-soft: #fde7ed;
+  --info: #2f6fdb;
+  --info-soft: #e6eefd;
+  --neutral-soft: #edf1ef;
+
+  /* Charts */
+  --chart-current: #2bc48a;
+  --chart-previous: #a8b8b2;
+  --chart-grid: #e8eeeb;
+
+  /* Shape */
+  --radius-lg: 20px;
+  --radius: 16px;
+  --radius-sm: 10px;
+  --radius-pill: 999px;
+  --shadow-sm: 0 1px 2px rgba(15, 31, 27, 0.04);
+  --shadow: 0 1px 2px rgba(15, 31, 27, 0.04), 0 6px 20px rgba(15, 31, 27, 0.05);
+  --shadow-lg: 0 18px 50px rgba(15, 31, 27, 0.18);
+
+  --sidebar-width: 264px;
+  --sidebar-collapsed: 84px;
+  --topbar-height: 76px;
+
+  color-scheme: light;
+}
+
+/* Dark theme: set by ThemeContext as <html data-theme="dark"> */
+:root[data-theme="dark"] {
+  --bg: #0a1512;
+  --surface: #101d19;
+  --surface-2: #14241f;
+  --surface-3: #1a2d27;
+  --border: #213730;
+  --text: #e5efeb;
+  --text-2: #aebfb8;
+  --muted: #758b83;
+
+  --primary: #2bc48a;
+  --primary-hover: #3bd69a;
+  --on-primary: #05221a;
+  --accent-soft: rgba(43, 196, 138, 0.14);
+
+  --sidebar-bg: #081d18;
+  --sidebar-hover: #102b24;
+  --sidebar-active: #133a31;
+
+  --success-soft: rgba(43, 196, 138, 0.15);
+  --warning: #e3a43c;
+  --warning-soft: rgba(227, 164, 60, 0.15);
+  --danger: #f2557a;
+  --danger-soft: rgba(242, 85, 122, 0.15);
+  --info: #6c9df2;
+  --info-soft: rgba(108, 157, 242, 0.15);
+  --neutral-soft: #1a2d27;
+
+  --chart-previous: #557068;
+  --chart-grid: #1d302a;
+
+  --shadow-sm: none;
+  --shadow: 0 1px 0 rgba(255, 255, 255, 0.02);
+  --shadow-lg: 0 18px 50px rgba(0, 0, 0, 0.5);
+
+  color-scheme: dark;
+}
