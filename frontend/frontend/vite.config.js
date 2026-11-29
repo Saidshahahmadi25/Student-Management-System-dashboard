@@ -8,8 +8,9 @@ export default defineConfig({
     port: 5173,
     // Any request to /api is forwarded to the Express backend,
     // so the frontend can call "/api/..." without CORS problems.
+    // Set API_PROXY to point at a different backend (e.g. a second copy on another port).
     proxy: {
-      '/api': 'http://localhost:5000',
+      '/api': process.env.API_PROXY || 'http://localhost:5000',
     },
   },
 })

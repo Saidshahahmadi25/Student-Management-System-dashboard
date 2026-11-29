@@ -15,6 +15,7 @@ import AdminOverview from './pages/admin/AdminOverview'
 import TeachersPage from './pages/admin/TeachersPage'
 import UsersPage from './pages/admin/UsersPage'
 import SettingsPage from './pages/admin/SettingsPage'
+import VisitorsPage from './pages/admin/VisitorsPage'
 
 import TeacherOverview from './pages/teacher/TeacherOverview'
 
@@ -51,6 +52,7 @@ export default function App() {
         <Route path="users" element={<UsersPage />} />
         <Route path="assignments" element={<AssignmentsPage />} />
         <Route path="submissions" element={<SubmissionsPage />} />
+        <Route path="visitors" element={<VisitorsPage />} />
         <Route path="reports" element={<ReportsPage />} />
         <Route path="profile" element={<ProfilePage />} />
         <Route path="settings" element={<SettingsPage />} />

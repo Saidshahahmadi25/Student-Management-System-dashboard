@@ -16,7 +16,7 @@ export default function StatCard({ label, value, suffix = '', icon: Icon, tone =
               <span className="skeleton" style={{ width: 70, height: 26 }} />
             ) : (
               <span>
-                {formatNumber(value)}
+                {typeof value === 'string' ? value : formatNumber(value)}
                 {value != null && suffix}
               </span>
             )}

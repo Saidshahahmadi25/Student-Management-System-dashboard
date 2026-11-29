@@ -7,6 +7,7 @@ import {
   BookOpen,
   ChartColumn,
   ClipboardList,
+  DoorOpen,
   FileCheck,
   GraduationCap,
   LayoutDashboard,
@@ -28,6 +29,7 @@ export const navigation = {
         { label: 'Users', path: '/admin/users', icon: UserCog },
         { label: 'Assignments', path: '/admin/assignments', icon: ClipboardList },
         { label: 'Submissions', path: '/admin/submissions', icon: FileCheck, badge: 'pendingSubmissions' },
+        { label: 'Visitors', path: '/admin/visitors', icon: DoorOpen },
       ],
     },
     {

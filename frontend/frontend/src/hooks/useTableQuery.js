@@ -31,6 +31,8 @@ export default function useTableQuery(defaults) {
   }
 
   const setFilter = (key) => (value) => update({ [key]: value, page: 1 })
+  // Change several filters in one go: setFilters({ range: 'custom', from: '2026-11-03' })
+  const setFilters = (changes) => update({ ...changes, page: 1 })
   const setPage = (page) => update({ page })
 
   // Search box with debounce
@@ -41,5 +43,5 @@ export default function useTableQuery(defaults) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [debounced])
 
-  return { query, setFilter, setPage, searchText, setSearchText }
+  return { query, setFilter, setFilters, setPage, searchText, setSearchText }
 }

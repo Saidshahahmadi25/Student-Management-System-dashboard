@@ -37,6 +37,7 @@ app.use("/api/assignments", require("./routes/assignmentRoutes"));
 app.use("/api/submissions", require("./routes/submissionRoutes"));
 app.use("/api/dashboard", require("./routes/dashboardRoutes"));
 app.use("/api/reports", require("./routes/reportRoutes"));
+app.use("/api/visitors", require("./routes/visitorRoutes"));
 
 // Errors (must come after the routes)
 app.use(notFound);

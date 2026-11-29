@@ -18,6 +18,7 @@ export default function BarChartCard({
   height = 260,
   colorFor,
   maxValue,
+  emptyText = 'This chart fills in once work has been graded.',
 }) {
   const hasData = data && data.some((d) => d[yKey] != null && d[yKey] !== 0)
 
@@ -32,7 +33,7 @@ export default function BarChartCard({
         </div>
       </div>
       {!hasData ? (
-        <EmptyState title="No data yet" text="This chart fills in once work has been graded." />
+        <EmptyState title="No data yet" text={emptyText} />
       ) : (
         <div style={{ height, padding: '6px 16px 16px 4px' }}>
           <ResponsiveContainer width="100%" height="100%">

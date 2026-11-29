@@ -6,6 +6,13 @@
       "runtimeExecutable": "npm",
       "runtimeArgs": ["--prefix", "frontend/frontend", "run", "dev"],
       "port": 5173
+    },
+    {
+      "name": "frontend-visitors-test",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "frontend/frontend", "run", "dev", "--", "--port", "5174", "--strictPort"],
+      "env": { "API_PROXY": "http://localhost:5055" },
+      "port": 5174
     }
   ]
 }

@@ -14,12 +14,12 @@ const RANGES = [
   { value: 90, label: '90 days' },
 ]
 
-function ChartTooltip({ active, payload }) {
+function ChartTooltip({ active, payload, label = 'Submissions' }) {
   if (!active || !payload?.length) return null
   const point = payload[0].payload
   return (
     <div className="chart-tooltip">
-      <div className="chart-tooltip-title">Submissions</div>
+      <div className="chart-tooltip-title">{label}</div>
       <div className="chart-tooltip-row">
         <span style={{ color: 'var(--accent-strong)' }}>● {point.current}</span>
         <span className="muted">{shortDate(point.date)}</span>
@@ -32,7 +32,8 @@ function ChartTooltip({ active, payload }) {
   )
 }
 
-export default function TrendChart({ title = 'Submissions', data, range, onRangeChange, loading, error, onRetry }) {
+// tooltipLabel: what one point counts ("Submissions", "Visitors"…)
+export default function TrendChart({ title = 'Submissions', tooltipLabel = 'Submissions', data, range, onRangeChange, loading, error, onRetry }) {
   const change = data?.changePercent
 
   return (
@@ -100,7 +101,7 @@ export default function TrendChart({ title = 'Submissions', data, range, onRange
                 tickLine={false}
                 width={36}
               />
-              <Tooltip content={<ChartTooltip />} cursor={{ stroke: 'var(--accent)', strokeWidth: 24, strokeOpacity: 0.12 }} />
+              <Tooltip content={<ChartTooltip label={tooltipLabel} />} cursor={{ stroke: 'var(--accent)', strokeWidth: 24, strokeOpacity: 0.12 }} />
               <Area
                 type="monotone"
                 dataKey="previous"

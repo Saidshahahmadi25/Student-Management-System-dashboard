@@ -68,6 +68,23 @@ export const toInputDateTime = (value) => {
   return new Date(d.getTime() - offset).toISOString().slice(0, 16)
 }
 
+// "2:45 PM"
+export const formatTime = (value) =>
+  value ? new Date(value).toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' }) : '—'
+
+// 9 -> "9 AM", 13 -> "1 PM"  (an hour of the day, 0–23)
+export const hourLabel = (hour) => `${hour % 12 || 12} ${hour < 12 ? 'AM' : 'PM'}`
+
+// Minutes -> "45 min" / "2h 10m"
+export const formatDuration = (minutes) => {
+  if (minutes == null) return '—'
+  const m = Math.max(0, Math.round(minutes))
+  if (m < 60) return `${m} min`
+  return `${Math.floor(m / 60)}h${m % 60 ? ` ${m % 60}m` : ''}`
+}
+
+export const isSameDay = (a, b) => new Date(a).toDateString() === new Date(b).toDateString()
+
 export const greeting = () => {
   const hour = new Date().getHours()
   if (hour < 12) return 'Good morning'

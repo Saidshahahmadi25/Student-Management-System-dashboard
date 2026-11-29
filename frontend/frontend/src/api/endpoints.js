@@ -60,6 +60,17 @@ export const reportsApi = {
   get: (params) => api.get('/reports', { params: clean(params) }).then(body),
 }
 
+export const visitorsApi = {
+  list: (params) => api.get('/visitors', { params: clean(params) }).then(body),
+  export: (params) => api.get('/visitors/export', { params: clean(params) }).then(body),
+  stats: (params) => api.get('/visitors/stats', { params: clean(params) }).then(body),
+  daily: (range = 30, tz) => api.get('/visitors/daily', { params: clean({ range, tz }) }).then(body),
+  create: (data) => api.post('/visitors', data).then(body),
+  update: (id, data) => api.put(`/visitors/${id}`, data).then(body),
+  checkOut: (id) => api.patch(`/visitors/${id}/checkout`).then(body),
+  remove: (id) => api.delete(`/visitors/${id}`).then(body),
+}
+
 export const systemApi = {
   health: () => api.get('/health').then(body),
 }

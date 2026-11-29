@@ -16,6 +16,8 @@ const PRESETS = {
   admin: { label: 'Admin', tone: 'danger' },
   teacher: { label: 'Teacher', tone: 'info' },
   student: { label: 'Student', tone: 'success' },
+  inside: { label: 'Inside', tone: 'warning' },
+  'checked-out': { label: 'Checked out', tone: 'success' },
 }
 
 export default function StatusChip({ status, label, tone, dot = true }) {

@@ -440,6 +440,8 @@
 .alert-error { background: var(--danger-soft); color: var(--danger); }
 .alert-info { background: var(--info-soft); color: var(--info); }
 .alert-success { background: var(--success-soft); color: var(--success); }
+.alert-warning { background: var(--warning-soft); color: var(--warning); align-items: center; }
+.alert-warning .btn { margin-left: auto; }
 .alert svg { flex-shrink: 0; margin-top: 1px; }
 
 /* ---------------- Dropdown / row menu ---------------- */
